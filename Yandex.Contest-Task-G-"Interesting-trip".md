@@ -1,14 +1,14 @@
 [Yandex.Contest](https://contest.yandex.ru/contest/8458) **Task G. "Interesting trip"**<br/><br/>
-_Условие задачи_<br/>
-Не секрет, что некоторые программисты очень любят путешествовать. Хорошо всем известный программист Петя тоже очень любит путешествовать, посещать музеи и осматривать достопримечательности других городов.
-Для перемещений между из города в город он предпочитает использовать машину. При этом он заправляется только на станциях в городах, но не на станциях по пути. Поэтому он очень аккуратно выбирает маршруты, чтобы машина не заглохла в дороге. А ещё Петя очень важный член команды, поэтому он не может себе позволить путешествовать слишком долго. Он решил написать программу, которая поможет ему с выбором очередного путешествия. Но так как сейчас у него слишком много других задач, он попросил вас помочь ему.
-Расстояние между двумя городами считается как сумма модулей разности по каждой из координат. Дороги есть между всеми парами городов.
+_Task_<br/>
+There is no secret that some programmers do love travelling. The well-known programmer Peter is also very fond of travelling, visiting museums and sightseeing in other cities.
+He prefers to use a car for movements between cities.  At the same time he fuels his car only at city stations, not at road stations. That's why he chooses routes very carefully so the car does not stall on the road. One more thing that Peter is a very important member of the team, so he can not afford to travel for too long time. He decided to write a program that helps him to choose next trip. But since he has too many other tasks now, he asked you to help him. The distance between two cities is the sum of the modules of the difference for each of the coordinates. There are roads between any pair of cities.
 
-_Формат ввода_<br/>
-В первой строке входных данных записано количество городов n (2≤n≤1000). В следующих n строках даны два целых числа: координаты каждого города, не превосходящие по модулю миллиарда. Все города пронумерованы числами от 1 до n в порядке записи во входных данных.В следующей строке записано целое положительное число k, не превосходящее двух миллиардов, — максимальное расстояние между городами, которое Петя может преодолеть без дозаправки машины.
-В последней строке записаны два различных числа — номер города, откуда едет Петя, и номер города, куда он едет.
+_Input_<br/>
+The input data first line contains the number of cities _n_ (2≤n≤1000). The next _n_ lines contain two integers: the coordinates of each city, not exceeding a billion in absolute value. All cities are numbered from 1 to _n_ in the same order they entered. The next line contains a positive integer _k_, not exceeding two billions - the maximum distance between cities Peter can overcome without refueling his car. The last line stores two different integers which are the number of the city Peter is coming from and the number on the city he is going to.
 
-_Формат вывода_<br/>
-Если существуют пути, удовлетворяющие описанным выше условиям, то выведите минимальное количество дорог, которое нужно проехать, чтобы попасть из начальной точки маршрута в конечную. Если пути не существует, выведите -1.
+_Output_<br/>
+If there are paths that satisfy the described above conditions, then print the minimum number of roads that need to be passed from the starting point to the final one. If the path does not exist, ptint -1.
 
-[**Solution**](https://github.com/okvera/competitive-programming/blob/main/Yandex.Contest/BFS.cpp) (обход графа в ширину)
+**Solution**<br/>
+Algorithm: Breadth-first search<br/>
+[Code](https://github.com/okvera/competitive-programming/blob/main/Yandex.Contest/BFS.cpp)
